@@ -3,7 +3,7 @@
  "package": "autoflake",
  "version": "1.0.0",
  "title": "مكتبة autoflake للغة APL",
- "description": "مكتبة autoflake للغة APL. كلمات عربية للغة APL تلف حزمة autoflake.",
+ "description": "إزالة الاستيرادات والمتغيرات غير المستخدمة من الكود بأسماء عربية: قراءة الإعدادات ورسائل التنبيه.",
  "entry": "autoflake_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
